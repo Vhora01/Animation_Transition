@@ -11,7 +11,7 @@ import SwiftUI
 struct Animation_TransitionApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            GestureLearningView()
         }
     }
 }
